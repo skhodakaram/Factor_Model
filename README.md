@@ -59,7 +59,7 @@
 
 ```
 
-- This work is licensed under a BSD 3-Clause OSS License.
+- This work is licensed under a BSD 3-Clause License.
 
 
 Shabnam Khodakaramzadeh
