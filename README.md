@@ -40,7 +40,7 @@
 
 # Acknowledgments:
 
-  This research is supported by the ERC Starting Grant TRUST-949796 and was conducted in Delft University of Technology.
+  This research is supported by the ERC Starting Grant TRUST-949796 and by the NSF CAREER ECCS-2541066 and was conducted in Delft University of Technology.
 
 # Citing:  
 
